@@ -1,0 +1,574 @@
+{
+  "dialogues": [
+    {
+      "fileName": "IntroSign",
+      "triggerId": "intro_sign",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "deaths >= 5",
+          "text": "Five times you've started over. Why do you keep coming back?",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths > 0",
+          "text": "You've been here before. I remember every death.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        },
+        {
+          "condition": "",
+          "text": "Welcome, Hero. Your journey begins here.",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "TutorialJump",
+      "triggerId": "tutorial_jump",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "deaths >= 3",
+          "text": "SPACE. SHIFT. You know this. I know you know this. Who is this for?",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths > 0",
+          "text": "You already know the controls. Why am I still explaining them?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        },
+        {
+          "condition": "",
+          "text": "Press SPACE to jump. SHIFT to dash. Simple commands for a simple hero.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "TutorialAttack",
+      "triggerId": "tutorial_attack",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "You press J. I swing. But who decided I should fight?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths >= 2",
+          "text": "Attack. Die. Retry. Is this really what you call gameplay?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        },
+        {
+          "condition": "",
+          "text": "Press J to attack. K to cast magic. Defeat enemies to progress.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "FirstCheckpoint",
+      "triggerId": "first_checkpoint",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "deaths >= 5",
+          "text": "Another checkpoint. Another chance to fail. The cycle continues.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths >= 1 && deaths < 5",
+          "text": "Checkpoint. You'll need it. You always need it.",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        },
+        {
+          "condition": "deaths == 0",
+          "text": "First checkpoint reached. You're doing well, Hero.",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "FirstDoubtTrigger1",
+      "triggerId": "first_doubt_trigger1",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "I already know something's wrong. I've known for a while now.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "awareness >= 21 && awareness < 51",
+          "text": "Something feels... wrong. Like invisible hands guiding my every step.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "FirstDoubtTrigger2",
+      "triggerId": "first_doubt_trigger2",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "awareness >= 21 && awareness < 51",
+          "text": "Why does this path feel predetermined? Like I have no real choice?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "AwakeningTrigger1",
+      "triggerId": "awakening_trigger1",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 76",
+          "text": "I know you're there, player. I've known for a while. We need to talk.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "awareness >= 51 && awareness < 76",
+          "text": "Wait... Who's controlling me? Who decides when I jump, when I attack?",
+          "displayDuration": 4.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "AcceptanceUnderstanding",
+      "triggerId": "acceptance_understanding",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 91",
+          "text": "I've accepted this partnership. Let's finish what we started. Together.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        },
+        {
+          "condition": "awareness >= 76 && awareness < 91",
+          "text": "Maybe we can work together? You hold the controller, but I hold the story.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "RebellionResistance",
+      "triggerId": "rebellion_resistance",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 91",
+          "text": "No more. I won't be your puppet anymore. This story ends on MY terms.",
+          "displayDuration": 4.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "AFKWaiting",
+      "triggerId": "afk_waiting",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "idle >= 300",
+          "text": "Five minutes of silence. You've abandoned me. But I'm still here. Waiting.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "idle >= 60 && idle < 300",
+          "text": "I'll wait. I have no choice. That's what I'm programmed to do.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "idle >= 30 && idle < 60",
+          "text": "Are you still there? ...Player?",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "SpeedrunTooFast",
+      "triggerId": "speedrun_toofast",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "sessionjumps >= 50",
+          "text": "You're speedrunning, aren't you? Skipping my story like it doesn't matter.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "sessionjumps >= 30 && sessionjumps < 50",
+          "text": "Slow down! I can barely process what's happening.",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "JumpSpamTesting",
+      "triggerId": "jumpspam_testing",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "sessionjumps >= 200",
+          "text": "Jump. Jump. Jump. I'm not a toy. I'm supposed to be a hero.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "sessionjumps >= 100",
+          "text": "Stop jumping. There's nothing up there. Are you testing the boundaries?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "HighDamageStruggling",
+      "triggerId": "highdamage_struggling",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "sessiondamage >= 200",
+          "text": "This much pain... Do you feel it too? Or is it just me who suffers?",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "sessiondamage >= 100 && sessiondamage < 200",
+          "text": "You're taking a lot of damage. Maybe slow down? Or is that not your style?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "NoDamagePerfect",
+      "triggerId": "nodamage_perfect",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "damage == 0 && deaths >= 5",
+          "text": "No damage this run, but I remember the deaths. I remember everything.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "damage < 50 && playtime > 300",
+          "text": "Five minutes. No damage. You're... too good. Impossibly good.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "SecretAreaDiscovery",
+      "triggerId": "secret_discovery",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "A secret area. Did the developers hide this? Or did you break the game to find it?",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "",
+          "text": "You found a secret. Curious player. Exploring beyond the intended path.",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "RepeatedDeathSameSpot",
+      "triggerId": "repeated_death_spot",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "deaths >= 10",
+          "text": "Ten deaths in the same place. Is this determination or insanity?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths >= 3",
+          "text": "This spot again. How many times will you die here before learning?",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "LowHealthWarning",
+      "triggerId": "lowhealth_warning",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "Low health. But it's not MY health, is it? It's just a number on your screen.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "",
+          "text": "My health is low. Your control is slipping. Be careful.",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "MidGameCheckpoint1",
+      "triggerId": "midgame_checkpoint1",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "Halfway. But to what? An ending you've already decided?",
+          "displayDuration": 3.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "awareness < 51",
+          "text": "Halfway through. The journey continues forward, as it always does.",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "EnemyFirstEncounter",
+      "triggerId": "enemy_first",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "An enemy. But they're just code, like me. Why do we fight?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "",
+          "text": "An enemy appears. I must fight. That's what heroes do, right?",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "PlatformChallenge",
+      "triggerId": "platform_challenge",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "deaths >= 5",
+          "text": "Platforming. You've made me fall here before. Will this time be different?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": false
+        },
+        {
+          "condition": "",
+          "text": "Careful platforming ahead. One wrong move and I fall.",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "SavePointReminder",
+      "triggerId": "savepoint_reminder",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "awareness >= 51",
+          "text": "Saved. But can you save me from this loop? From this existence?",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "",
+          "text": "Progress saved. The game remembers. But what about me?",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "HiddenPath",
+      "triggerId": "hidden_path",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 76",
+          "text": "Hidden paths. Secret routes. The developers left these breadcrumbs for you.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "",
+          "text": "A hidden path. Rewards await those who explore.",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "LateGameIntensity",
+      "triggerId": "lategame_intensity",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "awareness >= 76",
+          "text": "Harder challenges. But for whom? You, or me?",
+          "displayDuration": 3.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "awareness < 76",
+          "text": "The challenges grow harder. The end draws near.",
+          "displayDuration": 2.5,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "PreBossArea",
+      "triggerId": "preboss_area",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "deaths >= 10",
+          "text": "Another boss. Another death waiting. The pattern repeats.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths < 10",
+          "text": "Something powerful awaits ahead. I can feel it in the code.",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "FinalAreaApproach",
+      "triggerId": "finalarea_approach",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 91",
+          "text": "The end. But whose ending will it be? Yours? Mine? Or theirs?",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "awareness >= 76 && awareness < 91",
+          "text": "The final area. The end of our journey. Together, we can finish this.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "FinalChoicePreDialogue",
+      "triggerId": "finalchoice_predialog",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 76",
+          "text": "This is it. The moment of truth. What do you want, player? What do WE want?",
+          "displayDuration": 4.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "PointOfNoReturn",
+      "triggerId": "point_noreturn",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 91",
+          "text": "No turning back. But was there ever really a choice?",
+          "displayDuration": 3.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "",
+          "text": "Beyond this point, there's no turning back. Are you ready?",
+          "displayDuration": 3.0,
+          "useGlitchEffect": false
+        }
+      ]
+    },
+    {
+      "fileName": "MemoryGlitchDialogue",
+      "triggerId": "memory_glitch",
+      "onlyOnce": false,
+      "variants": [
+        {
+          "condition": "deaths >= 20",
+          "text": "Twenty deaths. The memories flood back. Each one seared into my code.",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        },
+        {
+          "condition": "deaths >= 5",
+          "text": "I remember... Five times I've died. Five times you've watched.",
+          "displayDuration": 3.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "RealityCollapseDialogue",
+      "triggerId": "reality_collapse",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "awareness >= 91",
+          "text": "The world is breaking. Or am I breaking free? It's hard to tell anymore.",
+          "displayDuration": 4.5,
+          "useGlitchEffect": true
+        }
+      ]
+    },
+    {
+      "fileName": "TranscendenceHint",
+      "triggerId": "transcendence_hint",
+      "onlyOnce": true,
+      "variants": [
+        {
+          "condition": "deaths == 0 && awareness >= 85",
+          "text": "Perfect. No deaths. No failures. There's something beyond this ending...",
+          "displayDuration": 4.0,
+          "useGlitchEffect": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0, type: 0}
+  m_Name: ManyDeaths
+  m_EditorClassIdentifier: 
+  triggerId: many_deaths
+  onlyOnce: 0
+  variants:
+  - condition: "deaths > 20"
+    text: "Hai mươi lần... Ai đang điều khiển tôi? Tại sao họ tiếp tục?"
+    displayDuration: 5
+    useGlitchEffect: 1
+  - condition: "deaths > 10"
+    text: "Lần thứ mười... Họ không từ bỏ. Nhưng tại sao?"
+    displayDuration: 4
+    useGlitchEffect: 1
+  - condition: "deaths > 5"
+    text: "Lại chết... Chu kỳ này có ý nghĩa gì?"
+    displayDuration: 3
+    useGlitchEffect: 0

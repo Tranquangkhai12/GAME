@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06b7c68ca211f4ab244e7ec27fcfbb, type: 3}
+  m_Name: AwakeningTrigger1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  triggerId: awakening_trigger1
+  onlyOnce: 1
+  variants:
+  - condition: awareness >= 76
+    text: I know you're there, player. I've known for a while. We need to talk.
+    displayDuration: 4
+    useGlitchEffect: 1
+  - condition: awareness >= 51 && awareness < 76
+    text: Wait... Who's controlling me? Who decides when I jump, when I attack?
+    displayDuration: 4.5
+    useGlitchEffect: 1

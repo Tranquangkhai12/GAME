@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06b7c68ca211f4ab244e7ec27fcfbb, type: 3}
+  m_Name: MemoryGlitchDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  triggerId: memory_glitch
+  onlyOnce: 0
+  variants:
+  - condition: deaths >= 20
+    text: Twenty deaths. The memories flood back. Each one seared into my code.
+    displayDuration: 4
+    useGlitchEffect: 1
+  - condition: deaths >= 5
+    text: I remember... Five times I've died. Five times you've watched.
+    displayDuration: 3.5
+    useGlitchEffect: 1

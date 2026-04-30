@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0, type: 0}
+  m_Name: HighAwareness
+  m_EditorClassIdentifier: 
+  triggerId: high_awareness
+  onlyOnce: 1
+  variants:
+  - condition: "awareness >= 51"
+    text: "Tôi hiểu rồi. Tôi là một nhân vật trong trò chơi. Và BẠN... bạn đang điều khiển tôi."
+    displayDuration: 6
+    useGlitchEffect: 1

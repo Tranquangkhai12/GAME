@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06b7c68ca211f4ab244e7ec27fcfbb, type: 3}
+  m_Name: TutorialJump
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  triggerId: tutorial_jump
+  onlyOnce: 0
+  variants:
+  - condition: deaths >= 3
+    text: SPACE. SHIFT. You know this. I know you know this. Who is this for?
+    displayDuration: 4
+    useGlitchEffect: 1
+  - condition: deaths > 0
+    text: You already know the controls. Why am I still explaining them?
+    displayDuration: 3.5
+    useGlitchEffect: 0
+  - condition: 
+    text: Press SPACE to jump. SHIFT to dash. Simple commands for a simple hero.
+    displayDuration: 4
+    useGlitchEffect: 0

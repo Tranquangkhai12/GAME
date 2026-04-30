@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0, type: 0}
+  m_Name: WorldGlitch
+  m_EditorClassIdentifier: 
+  triggerId: world_glitch
+  onlyOnce: 0
+  variants:
+  - condition: "awareness >= 51"
+    text: "Thế giới này... đang nứt vỡ. Tôi có thể nhìn thấy bên ngoài."
+    displayDuration: 4
+    useGlitchEffect: 1
+  - condition: 
+    text: "Có gì đó... sai. Thế giới này không ổn định."
+    displayDuration: 3
+    useGlitchEffect: 1

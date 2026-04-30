@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: dd016b2031d8c9a499512311767b2c7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5006426336062446064
+    second: effect_geyser_layer_01_0
+  - first:
+      213: 8305482869185474736
+    second: effect_geyser_layer_01_1
+  - first:
+      213: -3098714778354962953
+    second: effect_geyser_layer_01_2
+  - first:
+      213: 8812247670769890234
+    second: effect_geyser_layer_01_3
+  - first:
+      213: -3634142296322021312
+    second: effect_geyser_layer_01_4
+  - first:
+      213: -1225681304783469571
+    second: effect_geyser_layer_01_5
+  - first:
+      213: -684529399500230805
+    second: effect_geyser_layer_01_6
+  - first:
+      213: 4612493960022226109
+    second: effect_geyser_layer_01_7
+  - first:
+      213: 5105278991118655362
+    second: effect_geyser_layer_01_8
+  - first:
+      213: 6313832259666588031
+    second: effect_geyser_layer_01_9
+  - first:
+      213: -1076456668160596904
+    second: effect_geyser_layer_01_10
+  - first:
+      213: 2183504763382515728
+    second: effect_geyser_layer_01_11
+  - first:
+      213: -511719414771022535
+    second: effect_geyser_layer_01_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 437
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01666d4c5c9958ab0800000000000000
+      internalID: -5006426336062446064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_1
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b074e94aa0034370800000000000000
+      internalID: 8305482869185474736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_2
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 398
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd26e7a3572ff4d0800000000000000
+      internalID: -3098714778354962953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_3
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 361
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3b00931946b4a70800000000000000
+      internalID: 8812247670769890234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_4
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 383
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048e08406dee09dc0800000000000000
+      internalID: -3634142296322021312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_5
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 347
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df34b84e8518dfee0800000000000000
+      internalID: -1225681304783469571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_6
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 337
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f2a7053201086f0800000000000000
+      internalID: -684529399500230805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_7
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 306
+        width: 28
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db472cf81ded20040800000000000000
+      internalID: 4612493960022226109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_8
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 315
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f54e8813899d640800000000000000
+      internalID: 5105278991118655362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 281
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7134d0fcfc3f9750800000000000000
+      internalID: 6313832259666588031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_10
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 282
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854ef261d58af01f0800000000000000
+      internalID: -1076456668160596904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_11
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 268
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018c9ca730e5d4e10800000000000000
+      internalID: 2183504763382515728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: effect_geyser_layer_01_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 200
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93507e947e106e8f0800000000000000
+      internalID: -511719414771022535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      effect_geyser_layer_01_0: -5006426336062446064
+      effect_geyser_layer_01_1: 8305482869185474736
+      effect_geyser_layer_01_10: -1076456668160596904
+      effect_geyser_layer_01_11: 2183504763382515728
+      effect_geyser_layer_01_12: -511719414771022535
+      effect_geyser_layer_01_2: -3098714778354962953
+      effect_geyser_layer_01_3: 8812247670769890234
+      effect_geyser_layer_01_4: -3634142296322021312
+      effect_geyser_layer_01_5: -1225681304783469571
+      effect_geyser_layer_01_6: -684529399500230805
+      effect_geyser_layer_01_7: 4612493960022226109
+      effect_geyser_layer_01_8: 5105278991118655362
+      effect_geyser_layer_01_9: 6313832259666588031
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

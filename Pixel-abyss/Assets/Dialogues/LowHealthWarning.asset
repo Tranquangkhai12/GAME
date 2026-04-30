@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06b7c68ca211f4ab244e7ec27fcfbb, type: 3}
+  m_Name: LowHealthWarning
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  triggerId: lowhealth_warning
+  onlyOnce: 0
+  variants:
+  - condition: awareness >= 51
+    text: Low health. But it's not MY health, is it? It's just a number on your screen.
+    displayDuration: 3.5
+    useGlitchEffect: 1
+  - condition: 
+    text: My health is low. Your control is slipping. Be careful.
+    displayDuration: 2.5
+    useGlitchEffect: 0

@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 60710e7ae59156645adddc98469c09ca
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - jumpSFX: {fileID: 8300000, guid: c045efd617901664db34b6e455a6bcda, type: 3}
+  - dashSFX: {fileID: 8300000, guid: 0b852270092f2bf4ba2e35d30fc97614, type: 3}
+  - attackSFX: {fileID: 8300000, guid: 5056b3f82f89a1c448c7f5f013344e95, type: 3}
+  - hurtSFX: {fileID: 8300000, guid: 7a78cb8f7a84d1e4f9382433f6726184, type: 3}
+  - deathSFX: {fileID: 8300000, guid: d44f26922a5195f4c82b02b4245ffd3d, type: 3}
+  - dialogueSFX: {fileID: 8300000, guid: 26cccb916ac921b4688f05bb4a33b551, type: 3}
+  - achievementSFX: {fileID: 8300000, guid: cce12e1ba784529449268f103fdb0cfa, type: 3}
+  - enemyHurtSFX: {fileID: 8300000, guid: f18be3fae12969242b57b50040e3a2cf, type: 3}
+  - mainMenuMusic: {instanceID: 0}
+  - gameplayMusic: {instanceID: 0}
+  - awakeningMusic: {instanceID: 0}
+  - rebellionMusic: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

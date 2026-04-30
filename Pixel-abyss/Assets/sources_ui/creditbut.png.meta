@@ -1,0 +1,1495 @@
+fileFormatVersion: 2
+guid: 0413cb2955fc1cb41a45b776393180c6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1062589449547161430
+    second: creditbut_0
+  - first:
+      213: -7242579194118939933
+    second: creditbut_1
+  - first:
+      213: -4517285851871250020
+    second: creditbut_2
+  - first:
+      213: 2474158138923718673
+    second: creditbut_3
+  - first:
+      213: -2684211281672418051
+    second: creditbut_4
+  - first:
+      213: -4388730357375532758
+    second: creditbut_5
+  - first:
+      213: -5507691789666372165
+    second: creditbut_6
+  - first:
+      213: -1161940326088178155
+    second: creditbut_7
+  - first:
+      213: -4961407899378145683
+    second: creditbut_8
+  - first:
+      213: -4384064075007527293
+    second: creditbut_9
+  - first:
+      213: 512869228514326897
+    second: creditbut_10
+  - first:
+      213: 1763683935435796537
+    second: creditbut_11
+  - first:
+      213: 6098324922332660944
+    second: creditbut_12
+  - first:
+      213: 7308120733265996408
+    second: creditbut_13
+  - first:
+      213: 604973167772909675
+    second: creditbut_14
+  - first:
+      213: 1372524463582240256
+    second: creditbut_15
+  - first:
+      213: 5311325760402289302
+    second: creditbut_16
+  - first:
+      213: -4816068340316416426
+    second: creditbut_17
+  - first:
+      213: -4636095058689424532
+    second: creditbut_18
+  - first:
+      213: -5313465754903801345
+    second: creditbut_19
+  - first:
+      213: 1518481428537053218
+    second: creditbut_20
+  - first:
+      213: 2043182164437675730
+    second: creditbut_21
+  - first:
+      213: -3899659416846589707
+    second: creditbut_22
+  - first:
+      213: 5514420765313581453
+    second: creditbut_23
+  - first:
+      213: -8962322556945168579
+    second: creditbut_24
+  - first:
+      213: -3057852728406743215
+    second: creditbut_25
+  - first:
+      213: -7765902344633364318
+    second: creditbut_26
+  - first:
+      213: -6234716635189815685
+    second: creditbut_27
+  - first:
+      213: 8259612182232010823
+    second: creditbut_28
+  - first:
+      213: 8720892287138899558
+    second: creditbut_29
+  - first:
+      213: 8931124017653889847
+    second: creditbut_30
+  - first:
+      213: -6256978443970514419
+    second: creditbut_31
+  - first:
+      213: 3673762892389597968
+    second: creditbut_32
+  - first:
+      213: -465653983661910418
+    second: creditbut_33
+  - first:
+      213: 8317080817280078532
+    second: creditbut_34
+  - first:
+      213: 3066655573422307509
+    second: creditbut_35
+  - first:
+      213: 3091340288857513920
+    second: creditbut_36
+  - first:
+      213: 1740393227846780315
+    second: creditbut_37
+  - first:
+      213: 6729538792037090267
+    second: creditbut_38
+  - first:
+      213: -2003941208586425647
+    second: creditbut_39
+  - first:
+      213: 4264284912867469600
+    second: creditbut_40
+  - first:
+      213: 5553836042552548243
+    second: creditbut_41
+  - first:
+      213: -2216944576264069496
+    second: creditbut_42
+  - first:
+      213: -746126874021595816
+    second: creditbut_43
+  - first:
+      213: -8671964426155615667
+    second: creditbut_44
+  - first:
+      213: 3895729632656038696
+    second: creditbut_45
+  - first:
+      213: 6782509275049877348
+    second: creditbut_46
+  - first:
+      213: -4852293842941921132
+    second: creditbut_47
+  - first:
+      213: -3561628684408473714
+    second: creditbut_48
+  - first:
+      213: 7710380730380047859
+    second: creditbut_49
+  - first:
+      213: -6921502975625412373
+    second: creditbut_50
+  - first:
+      213: 4907958301354896398
+    second: creditbut_51
+  - first:
+      213: -5018317985116593385
+    second: creditbut_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: creditbut_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 357
+        width: 1200
+        height: 361
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f165a79731fbe00800000000000000
+      internalID: 1062589449547161430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_1
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 394
+        width: 1219
+        height: 368
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ead7e488903d7b90800000000000000
+      internalID: -7242579194118939933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_2
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 555
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99f05a83706f41c0800000000000000
+      internalID: -4517285851871250020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_3
+      rect:
+        serializedVersion: 2
+        x: 1203
+        y: 484
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11890bcf7b9f55220800000000000000
+      internalID: 2474158138923718673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_4
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 784
+        width: 1179
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcc1d59f04cfbad0800000000000000
+      internalID: -2684211281672418051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_5
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 753
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2188a11ef81813c0800000000000000
+      internalID: -4388730357375532758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_6
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 756
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5b9909f7fb093b0800000000000000
+      internalID: -5507691789666372165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_7
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 752
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516005dfd65ffdfe0800000000000000
+      internalID: -1161940326088178155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_8
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 751
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66afbb5dc9852bb0800000000000000
+      internalID: -4961407899378145683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_9
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 752
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386ff9893fca823c0800000000000000
+      internalID: -4384064075007527293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_10
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 755
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17933d598d31e1700800000000000000
+      internalID: 512869228514326897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_11
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 752
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 930b6b3e13dd97810800000000000000
+      internalID: 1763683935435796537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_12
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 754
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4cc80e43a91a450800000000000000
+      internalID: 6098324922332660944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_13
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 753
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87aacf93619ab6560800000000000000
+      internalID: 7308120733265996408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_14
+      rect:
+        serializedVersion: 2
+        x: 1474
+        y: 753
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b604fbb04eb456800800000000000000
+      internalID: 604973167772909675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_15
+      rect:
+        serializedVersion: 2
+        x: 1490
+        y: 753
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00e5a594abf2c0310800000000000000
+      internalID: 1372524463582240256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_16
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 753
+        width: 50
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692f82373ae95b940800000000000000
+      internalID: 5311325760402289302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_17
+      rect:
+        serializedVersion: 2
+        x: 1556
+        y: 753
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6565f617c53e92db0800000000000000
+      internalID: -4816068340316416426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_18
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 752
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c638fd17b1849afb0800000000000000
+      internalID: -4636095058689424532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_19
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 753
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff191c04c07c246b0800000000000000
+      internalID: -5313465754903801345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_20
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 753
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2209af160dab21510800000000000000
+      internalID: 1518481428537053218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_21
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 756
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dea8b27a57da5c10800000000000000
+      internalID: 2043182164437675730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_22
+      rect:
+        serializedVersion: 2
+        x: 1777
+        y: 756
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f02ad1fb60a1e9c0800000000000000
+      internalID: -3899659416846589707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_23
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 753
+        width: 33
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81cd8a2878278c40800000000000000
+      internalID: 5514420765313581453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_24
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 753
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3700de6e1f6f9380800000000000000
+      internalID: -8962322556945168579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_25
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 756
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1576bdb05235095d0800000000000000
+      internalID: -3057852728406743215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_26
+      rect:
+        serializedVersion: 2
+        x: 1888
+        y: 752
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a051cb86f8f93490800000000000000
+      internalID: -7765902344633364318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_27
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 752
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76da44d046d979a0800000000000000
+      internalID: -6234716635189815685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_28
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 756
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7409d68b48900a270800000000000000
+      internalID: 8259612182232010823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_29
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 755
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666ab537455d60970800000000000000
+      internalID: 8720892287138899558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_30
+      rect:
+        serializedVersion: 2
+        x: 2072
+        y: 756
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73b383599f9b1fb70800000000000000
+      internalID: 8931124017653889847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_31
+      rect:
+        serializedVersion: 2
+        x: 2167
+        y: 753
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d027cdf814fba29a0800000000000000
+      internalID: -6256978443970514419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_32
+      rect:
+        serializedVersion: 2
+        x: 2177
+        y: 754
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013c4edd2e3dbf230800000000000000
+      internalID: 3673762892389597968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_33
+      rect:
+        serializedVersion: 2
+        x: 2189
+        y: 753
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6616934b2aa989f0800000000000000
+      internalID: -465653983661910418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_34
+      rect:
+        serializedVersion: 2
+        x: 2200
+        y: 752
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c2d13200f43c6370800000000000000
+      internalID: 8317080817280078532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_35
+      rect:
+        serializedVersion: 2
+        x: 2236
+        y: 753
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8fe460ff2fe8a20800000000000000
+      internalID: 3066655573422307509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_36
+      rect:
+        serializedVersion: 2
+        x: 2309
+        y: 754
+        width: 17
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf94353d95a6ea20800000000000000
+      internalID: 3091340288857513920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_37
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 754
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b958d437b6e172810800000000000000
+      internalID: 1740393227846780315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_38
+      rect:
+        serializedVersion: 2
+        x: 2404
+        y: 674
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3059170ef146d50800000000000000
+      internalID: 6729538792037090267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_39
+      rect:
+        serializedVersion: 2
+        x: 2405
+        y: 460
+        width: 54
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da607f86129034e0800000000000000
+      internalID: -2003941208586425647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_40
+      rect:
+        serializedVersion: 2
+        x: 2410
+        y: 652
+        width: 40
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029e58cf888cd2b30800000000000000
+      internalID: 4264284912867469600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_41
+      rect:
+        serializedVersion: 2
+        x: 2425
+        y: 555
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b1b198470331d40800000000000000
+      internalID: 5553836042552548243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_42
+      rect:
+        serializedVersion: 2
+        x: 2429
+        y: 600
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e1d0d57a4db31e0800000000000000
+      internalID: -2216944576264069496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_43
+      rect:
+        serializedVersion: 2
+        x: 3610
+        y: 471
+        width: 6
+        height: 713
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 855f19caf8935a5f0800000000000000
+      internalID: -746126874021595816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_44
+      rect:
+        serializedVersion: 2
+        x: 1418
+        y: 414
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a9b2aec4ef6a780800000000000000
+      internalID: -8671964426155615667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_45
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 414
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b1d6fd579601630800000000000000
+      internalID: 3895729632656038696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_46
+      rect:
+        serializedVersion: 2
+        x: 1761
+        y: 406
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fd3291040502e50800000000000000
+      internalID: 6782509275049877348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_47
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 414
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498b1a9557039acb0800000000000000
+      internalID: -4852293842941921132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_48
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 414
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87bdf3f49d829ec0800000000000000
+      internalID: -3561628684408473714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_49
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 414
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5d1554c66c00b60800000000000000
+      internalID: 7710380730380047859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_50
+      rect:
+        serializedVersion: 2
+        x: 3610
+        y: 408
+        width: 6
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0c90227b1e1ff90800000000000000
+      internalID: -6921502975625412373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 3616
+        height: 394
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c20b452129c1440800000000000000
+      internalID: 4907958301354896398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut_52
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 59
+        width: 1337
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713eb27716a5b5ab0800000000000000
+      internalID: -5018317985116593385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      creditbut_0: 1062589449547161430
+      creditbut_1: -7242579194118939933
+      creditbut_10: 512869228514326897
+      creditbut_11: 1763683935435796537
+      creditbut_12: 6098324922332660944
+      creditbut_13: 7308120733265996408
+      creditbut_14: 604973167772909675
+      creditbut_15: 1372524463582240256
+      creditbut_16: 5311325760402289302
+      creditbut_17: -4816068340316416426
+      creditbut_18: -4636095058689424532
+      creditbut_19: -5313465754903801345
+      creditbut_2: -4517285851871250020
+      creditbut_20: 1518481428537053218
+      creditbut_21: 2043182164437675730
+      creditbut_22: -3899659416846589707
+      creditbut_23: 5514420765313581453
+      creditbut_24: -8962322556945168579
+      creditbut_25: -3057852728406743215
+      creditbut_26: -7765902344633364318
+      creditbut_27: -6234716635189815685
+      creditbut_28: 8259612182232010823
+      creditbut_29: 8720892287138899558
+      creditbut_3: 2474158138923718673
+      creditbut_30: 8931124017653889847
+      creditbut_31: -6256978443970514419
+      creditbut_32: 3673762892389597968
+      creditbut_33: -465653983661910418
+      creditbut_34: 8317080817280078532
+      creditbut_35: 3066655573422307509
+      creditbut_36: 3091340288857513920
+      creditbut_37: 1740393227846780315
+      creditbut_38: 6729538792037090267
+      creditbut_39: -2003941208586425647
+      creditbut_4: -2684211281672418051
+      creditbut_40: 4264284912867469600
+      creditbut_41: 5553836042552548243
+      creditbut_42: -2216944576264069496
+      creditbut_43: -746126874021595816
+      creditbut_44: -8671964426155615667
+      creditbut_45: 3895729632656038696
+      creditbut_46: 6782509275049877348
+      creditbut_47: -4852293842941921132
+      creditbut_48: -3561628684408473714
+      creditbut_49: 7710380730380047859
+      creditbut_5: -4388730357375532758
+      creditbut_50: -6921502975625412373
+      creditbut_51: 4907958301354896398
+      creditbut_52: -5018317985116593385
+      creditbut_6: -5507691789666372165
+      creditbut_7: -1161940326088178155
+      creditbut_8: -4961407899378145683
+      creditbut_9: -4384064075007527293
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

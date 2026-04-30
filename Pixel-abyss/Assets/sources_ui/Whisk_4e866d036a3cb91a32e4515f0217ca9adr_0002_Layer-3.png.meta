@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 64701a6a43b760c40a99946d47296649
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4315810006935059144
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_0
+  - first:
+      213: 4945883631006352282
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_1
+  - first:
+      213: -7981093494848628539
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_2
+  - first:
+      213: -8679605943316146009
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_3
+  - first:
+      213: 2013897225845628468
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_4
+  - first:
+      213: -2456607878401963587
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_5
+  - first:
+      213: 8671473795937009017
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_6
+  - first:
+      213: -4256117239391842205
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_7
+  - first:
+      213: 3277661817853223940
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_8
+  - first:
+      213: 996152528674482015
+    second: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 491
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8354f823aa92b14c0800000000000000
+      internalID: -4315810006935059144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_1
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 485
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a938d8e35fe43a440800000000000000
+      internalID: 4945883631006352282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_2
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 493
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c8dd5880c57d3190800000000000000
+      internalID: -7981093494848628539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_3
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 494
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8954e8168db8780800000000000000
+      internalID: -8679605943316146009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_4
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 480
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e5ca85bdcc2fb10800000000000000
+      internalID: 2013897225845628468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 201
+        height: 475
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9cc67762068edd0800000000000000
+      internalID: -2456607878401963587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_6
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 458
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97dfee55973475870800000000000000
+      internalID: 8671473795937009017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_7
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 471
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36012afabeb3fe4c0800000000000000
+      internalID: -4256117239391842205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 475
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404a00bbe089c7d20800000000000000
+      internalID: 3277661817853223940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 458
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57efbd627b03dd00800000000000000
+      internalID: 996152528674482015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_0: -4315810006935059144
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_1: 4945883631006352282
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_2: -7981093494848628539
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_3: -8679605943316146009
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_4: 2013897225845628468
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_5: -2456607878401963587
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_6: 8671473795937009017
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_7: -4256117239391842205
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_8: 3277661817853223940
+      Whisk_4e866d036a3cb91a32e4515f0217ca9adr_0002_Layer-3_9: 996152528674482015
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

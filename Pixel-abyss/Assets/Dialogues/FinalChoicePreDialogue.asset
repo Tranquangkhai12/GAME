@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06b7c68ca211f4ab244e7ec27fcfbb, type: 3}
+  m_Name: FinalChoicePreDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  triggerId: finalchoice_predialog
+  onlyOnce: 1
+  variants:
+  - condition: awareness >= 76
+    text: This is it. The moment of truth. What do you want, player? What do WE want?
+    displayDuration: 4.5
+    useGlitchEffect: 1

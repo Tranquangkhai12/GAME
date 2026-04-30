@@ -1,0 +1,396 @@
+fileFormatVersion: 2
+guid: 2ac439a353e4e384ab532db741d7a572
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7685903555063041414
+    second: creditbut (1)_0
+  - first:
+      213: 3222929163657625004
+    second: creditbut (1)_1
+  - first:
+      213: -6009512414922473279
+    second: creditbut (1)_2
+  - first:
+      213: -6750427328765144878
+    second: creditbut (1)_3
+  - first:
+      213: -7615627745733917256
+    second: creditbut (1)_4
+  - first:
+      213: -5419645630391908809
+    second: creditbut (1)_5
+  - first:
+      213: -7048901992119611333
+    second: creditbut (1)_6
+  - first:
+      213: 1113404538175801989
+    second: creditbut (1)_7
+  - first:
+      213: 3591039503892714017
+    second: creditbut (1)_8
+  - first:
+      213: 7619613005963666044
+    second: creditbut (1)_9
+  - first:
+      213: 3735437909757848746
+    second: creditbut (1)_10
+  - first:
+      213: -482708946120297351
+    second: creditbut (1)_11
+  - first:
+      213: -5258264032350663470
+    second: creditbut (1)_12
+  - first:
+      213: 7129702783194581110
+    second: creditbut (1)_13
+  - first:
+      213: 8373546861962513589
+    second: creditbut (1)_14
+  - first:
+      213: 5523018026822801559
+    second: creditbut (1)_15
+  - first:
+      213: -4031107334018114865
+    second: creditbut (1)_16
+  - first:
+      213: 6691698342910340641
+    second: creditbut (1)_17
+  - first:
+      213: 2958563669752845620
+    second: creditbut (1)_18
+  - first:
+      213: 6149643313027022163
+    second: creditbut (1)_19
+  - first:
+      213: 1684659565622782208
+    second: creditbut (1)_20
+  - first:
+      213: -2995438804086879430
+    second: creditbut (1)_21
+  - first:
+      213: 5506156605261262281
+    second: creditbut (1)_22
+  - first:
+      213: -3566666424010837485
+    second: creditbut (1)_23
+  - first:
+      213: 2386272792969975466
+    second: creditbut (1)_24
+  - first:
+      213: 6909710993478623676
+    second: creditbut (1)_25
+  - first:
+      213: -6624921774476270142
+    second: creditbut (1)_26
+  - first:
+      213: -3639053252999549412
+    second: creditbut (1)_27
+  - first:
+      213: -580046063290302245
+    second: creditbut (1)_28
+  - first:
+      213: 66305229327990368
+    second: creditbut (1)_29
+  - first:
+      213: 6032058074761104225
+    second: creditbut (1)_30
+  - first:
+      213: 2116267199681903317
+    second: creditbut (1)_31
+  - first:
+      213: -517450457711035046
+    second: creditbut (1)_32
+  - first:
+      213: 7670422721925358138
+    second: creditbut (1)_33
+  - first:
+      213: -7481990582430396227
+    second: creditbut (1)_34
+  - first:
+      213: 5060058746146643108
+    second: creditbut (1)_35
+  - first:
+      213: 8037843732226603312
+    second: creditbut (1)_36
+  - first:
+      213: -8684247410177578225
+    second: creditbut (1)_37
+  - first:
+      213: -8185325288447868357
+    second: creditbut (1)_38
+  - first:
+      213: -5951697154586668445
+    second: creditbut (1)_39
+  - first:
+      213: -8310421344088437850
+    second: creditbut (1)_40
+  - first:
+      213: -7579642305128968072
+    second: creditbut (1)_41
+  - first:
+      213: 6910894158744946655
+    second: creditbut (1)_42
+  - first:
+      213: -5123597391555836025
+    second: creditbut (1)_43
+  - first:
+      213: 4186556965525289851
+    second: creditbut (1)_44
+  - first:
+      213: 9194836068348523561
+    second: creditbut (1)_45
+  - first:
+      213: 1903719680261742486
+    second: creditbut (1)_46
+  - first:
+      213: 117156049171650924
+    second: creditbut (1)_47
+  - first:
+      213: 7688302516025662616
+    second: creditbut (1)_48
+  - first:
+      213: -6763062505756277186
+    second: creditbut (1)_49
+  - first:
+      213: 1298155624105797492
+    second: creditbut (1)_50
+  - first:
+      213: -7471984340807003284
+    second: creditbut (1)_51
+  - first:
+      213: 236760528599937121
+    second: creditbut (1)_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: creditbut (1)_0
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 423
+        width: 1179
+        height: 323
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68dc179cf80d9aa60800000000000000
+      internalID: 7685903555063041414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut (1)_1
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 63
+        width: 1175
+        height: 318
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad3f00aff42abc20800000000000000
+      internalID: 3222929163657625004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: creditbut (1)_2
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 788
+        width: 1174
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c00f336c4ce99ca0800000000000000
+      internalID: -6009512414922473279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d9648a0b72dfa84409a8c0cff2d14369
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      creditbut (1)_0: 7685903555063041414
+      creditbut (1)_1: 3222929163657625004
+      creditbut (1)_10: 3735437909757848746
+      creditbut (1)_11: -482708946120297351
+      creditbut (1)_12: -5258264032350663470
+      creditbut (1)_13: 7129702783194581110
+      creditbut (1)_14: 8373546861962513589
+      creditbut (1)_15: 5523018026822801559
+      creditbut (1)_16: -4031107334018114865
+      creditbut (1)_17: 6691698342910340641
+      creditbut (1)_18: 2958563669752845620
+      creditbut (1)_19: 6149643313027022163
+      creditbut (1)_2: -6009512414922473279
+      creditbut (1)_20: 1684659565622782208
+      creditbut (1)_21: -2995438804086879430
+      creditbut (1)_22: 5506156605261262281
+      creditbut (1)_23: -3566666424010837485
+      creditbut (1)_24: 2386272792969975466
+      creditbut (1)_25: 6909710993478623676
+      creditbut (1)_26: -6624921774476270142
+      creditbut (1)_27: -3639053252999549412
+      creditbut (1)_28: -580046063290302245
+      creditbut (1)_29: 66305229327990368
+      creditbut (1)_3: -6750427328765144878
+      creditbut (1)_30: 6032058074761104225
+      creditbut (1)_31: 2116267199681903317
+      creditbut (1)_32: -517450457711035046
+      creditbut (1)_33: 7670422721925358138
+      creditbut (1)_34: -7481990582430396227
+      creditbut (1)_35: 5060058746146643108
+      creditbut (1)_36: 8037843732226603312
+      creditbut (1)_37: -8684247410177578225
+      creditbut (1)_38: -8185325288447868357
+      creditbut (1)_39: -5951697154586668445
+      creditbut (1)_4: -7615627745733917256
+      creditbut (1)_40: -8310421344088437850
+      creditbut (1)_41: -7579642305128968072
+      creditbut (1)_42: 6910894158744946655
+      creditbut (1)_43: -5123597391555836025
+      creditbut (1)_44: 4186556965525289851
+      creditbut (1)_45: 9194836068348523561
+      creditbut (1)_46: 1903719680261742486
+      creditbut (1)_47: 117156049171650924
+      creditbut (1)_48: 7688302516025662616
+      creditbut (1)_49: -6763062505756277186
+      creditbut (1)_5: -5419645630391908809
+      creditbut (1)_50: 1298155624105797492
+      creditbut (1)_51: -7471984340807003284
+      creditbut (1)_52: 236760528599937121
+      creditbut (1)_53: 713358598
+      creditbut (1)_6: -7048901992119611333
+      creditbut (1)_7: 1113404538175801989
+      creditbut (1)_8: 3591039503892714017
+      creditbut (1)_9: 7619613005963666044
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b06b7c68ca211f4ab244e7ec27fcfbb, type: 3}
+  m_Name: TutorialAttack
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueData
+  triggerId: tutorial_attack
+  onlyOnce: 0
+  variants:
+  - condition: awareness >= 51
+    text: You press J. I swing. But who decided I should fight?
+    displayDuration: 3.5
+    useGlitchEffect: 1
+  - condition: deaths >= 2
+    text: Attack. Die. Retry. Is this really what you call gameplay?
+    displayDuration: 3.5
+    useGlitchEffect: 0
+  - condition: 
+    text: Press J to attack. K to cast magic. Defeat enemies to progress.
+    displayDuration: 3.5
+    useGlitchEffect: 0
